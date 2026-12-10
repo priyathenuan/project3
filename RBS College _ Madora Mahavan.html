@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html -->
+<html lang="hi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b68">
+  <meta name="description" content="RBS College, Madora Mahavan — शिक्षा, ज्ञान और उज्ज्वल भविष्य की ओर।">
+  <title>RBS College | Madora Mahavan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./RBS College _ Madora Mahavan_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./RBS College _ Madora Mahavan_files/all.min.css">
+
+  <style>
+    :root {
+      --navy: #173b68;
+      --navy-dark: #102b4e;
+      --gold: #d9a83f;
+      --cream: #fbf8f1;
+      --paper: #ffffff;
+      --ink: #1d2939;
+      --muted: #667085;
+      --line: #e7eaf0;
+      --shadow: 0 18px 55px rgba(22, 48, 80, .10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Hind", sans-serif; color: var(--ink); background: var(--paper); line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; }
+
+    .container { width: min(1160px, 91%); margin: auto; }
+
+    .topbar {
+      background: var(--navy-dark);
+      color: #e8eef7;
+      font-size: .9rem;
+    }
+
+    .topbar-inner {
+      min-height: 39px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .topbar-links { display: flex; gap: 18px; }
+    .topbar a:hover { color: #ffd77e; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+
+    .header-main {
+      min-height: 96px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 265px; }
+
+    .crest {
+      width: 66px;
+      height: 72px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      position: relative;
+      color: white;
+      background: linear-gradient(145deg, #204b7d, #102a4a);
+      clip-path: polygon(50% 0, 95% 15%, 90% 69%, 50% 100%, 10% 69%, 5% 15%);
+      filter: drop-shadow(0 5px 6px rgba(18,48,79,.2));
+    }
+
+    .crest::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(255,218,143,.8);
+      clip-path: polygon(50% 0, 95% 15%, 90% 69%, 50% 100%, 10% 69%, 5% 15%);
+    }
+
+    .crest-inner { text-align: center; line-height: 1; z-index: 1; }
+    .crest-inner i { color: #f1cc78; font-size: 1.1rem; display: block; margin-bottom: 3px; }
+    .crest-inner strong { font: 800 1.1rem "Playfair Display", serif; letter-spacing: 1px; }
+    .crest-inner small { display: block; font-size: .43rem; letter-spacing: 1.2px; margin-top: 4px; }
+
+    .brand-title { font: 800 1.25rem "Playfair Display", serif; color: var(--navy); line-height: 1.2; }
+    .brand-subtitle { font-size: .86rem; color: var(--muted); margin-top: 4px; }
+
+    nav { display: flex; align-items: center; gap: 21px; }
+    nav a { font-weight: 600; font-size: .96rem; color: #344054; }
+    nav a:hover { color: var(--gold); }
+
+    .apply-link {
+      color: white !important;
+      background: var(--navy);
+      padding: 10px 17px;
+      border-radius: 7px;
+      transition: .2s;
+    }
+    .apply-link:hover { background: var(--navy-dark); }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: none;
+      color: var(--navy);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 570px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(13,35,62,.94) 0%, rgba(19,48,82,.78) 48%, rgba(15,38,67,.28) 100%),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1900&q=85")
+        center 48% / cover;
+    }
+
+    .hero-content { max-width: 680px; padding: 82px 0; position: relative; z-index: 1; }
+    .hero-tag { color: #f0ca73; font-weight: 700; letter-spacing: 2px; font-size: .9rem; text-transform: uppercase; }
+    .hero h1 {
+      font: 800 clamp(2.7rem, 6vw, 5rem)/1.1 "Playfair Display", serif;
+      margin: 16px 0;
+      text-wrap: balance;
+    }
+    .hero p { color: #e1e9f3; max-width: 590px; font-size: 1.15rem; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 28px; }
+
+    .btn {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      transition: .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: #17283c; }
+    .btn-light { border: 1px solid rgba(255,255,255,.65); color: white; }
+
+    .hero-stamp {
+      position: absolute;
+      right: 7%;
+      bottom: 42px;
+      width: 130px;
+      height: 130px;
+      border: 1px solid rgba(255,255,255,.52);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: #fff;
+      font: 700 .8rem "Playfair Display", serif;
+      letter-spacing: 1px;
+      transform: rotate(10deg);
+    }
+    .hero-stamp i { display: block; color: #f0ca73; font-size: 1.5rem; margin-bottom: 5px; }
+
+    .notice-wrap { margin-top: -28px; position: relative; z-index: 2; }
+    .notice {
+      display: grid;
+      grid-template-columns: 155px 1fr auto;
+      align-items: center;
+      gap: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      padding: 17px 22px;
+      border-left: 5px solid var(--gold);
+    }
+    .notice-label { font-weight: 800; color: var(--navy); }
+    .notice-text { color: #475467; }
+    .notice a { color: var(--navy); font-weight: 700; white-space: nowrap; }
+
+    section { padding: 86px 0; }
+    .section-heading { text-align: center; max-width: 700px; margin: 0 auto 38px; }
+    .section-kicker { color: #b18225; font-weight: 800; letter-spacing: 2px; font-size: .82rem; }
+    .section-heading h2 {
+      font: 700 clamp(2rem, 4vw, 3.1rem)/1.2 "Playfair Display", serif;
+      color: var(--navy);
+      margin: 9px 0 12px;
+    }
+    .section-heading p { color: var(--muted); }
+
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .about-image { min-height: 430px; overflow: hidden; border-radius: 10px; position: relative; }
+    .about-image img { height: 100%; min-height: 430px; object-fit: cover; }
+    .image-caption {
+      position: absolute; left: 18px; right: 18px; bottom: 18px;
+      background: rgba(16,43,78,.92); color: white; padding: 15px 18px; border-radius: 6px;
+    }
+    .image-caption strong { font: 700 1.15rem "Playfair Display", serif; }
+    .image-caption span { display: block; font-size: .9rem; color: #d9e3f0; }
+
+    .about-copy .section-kicker { text-align: left; }
+    .about-copy h2 { font: 700 clamp(2rem, 4vw, 3rem)/1.2 "Playfair Display", serif; color: var(--navy); margin: 10px 0 16px; }
+    .about-copy p { color: var(--muted); margin-bottom: 14px; }
+    .check-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 22px 0 25px; }
+    .check-list li { color: #344054; font-weight: 600; }
+    .check-list i { color: #b18225; margin-right: 8px; }
+
+    .cream-section { background: var(--cream); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card {
+      background: white; border: 1px solid #eee9df; border-radius: 9px;
+      padding: 26px; box-shadow: 0 8px 30px rgba(20,40,65,.04);
+      transition: .2s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .card-icon {
+      width: 54px; height: 54px; display: grid; place-items: center;
+      border-radius: 50%; background: #f8f0dd; color: #a5761d; font-size: 1.25rem; margin-bottom: 17px;
+    }
+    .card h3 { font: 700 1.25rem "Playfair Display", serif; color: var(--navy); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: .97rem; }
+
+    .stats {
+      background: var(--navy);
+      color: white;
+      padding: 45px 0;
+    }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; gap: 20px; }
+    .stat-number { color: #f0ca73; font: 800 2.4rem "Playfair Display", serif; }
+    .stat-label { color: #d7e2ef; }
+
+    .admission-panel {
+      background: linear-gradient(135deg, var(--navy), #24588e);
+      border-radius: 12px; color: white; padding: 42px;
+      display: flex; justify-content: space-between; align-items: center; gap: 25px;
+      box-shadow: var(--shadow);
+    }
+    .admission-panel h2 { font: 700 clamp(1.8rem, 4vw, 2.7rem) "Playfair Display", serif; }
+    .admission-panel p { color: #dce7f3; margin-top: 7px; }
+    .admission-panel .btn { flex: 0 0 auto; }
+
+    .campus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+    .campus-tile {
+      min-height: 220px; border-radius: 9px; overflow: hidden; position: relative;
+      background-size: cover; background-position: center;
+    }
+    .campus-tile::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(12,31,54,.9)); }
+    .campus-tile span { position: absolute; z-index: 1; bottom: 16px; left: 18px; color: white; font: 700 1.1rem "Playfair Display", serif; }
+
+    .contact-section { background: var(--cream); }
+    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 35px; }
+    .contact-info { background: var(--navy); color: white; border-radius: 10px; padding: 30px; }
+    .contact-info h3 { font: 700 1.6rem "Playfair Display", serif; margin-bottom: 20px; }
+    .contact-row { display: flex; gap: 14px; margin: 18px 0; color: #e0e8f1; }
+    .contact-row i { color: #f0ca73; width: 20px; padding-top: 5px; }
+    .contact-map {
+      min-height: 330px; border-radius: 10px; background: #e6e9ed;
+      display: grid; place-items: center; text-align: center; padding: 25px;
+      color: var(--navy);
+      background-image: linear-gradient(rgba(255,255,255,.76), rgba(255,255,255,.76)), url("https://images.unsplash.com/photo-1524666041070-9a8762d7b9a5?auto=format&fit=crop&w=1000&q=80");
+      background-size: cover; background-position: center;
+    }
+    .contact-map i { font-size: 2rem; color: #b18225; }
+    .contact-map h3 { font: 700 1.35rem "Playfair Display", serif; margin: 8px 0; }
+
+    footer { background: #0d223d; color: #c9d5e3; }
+    .footer-main { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 35px; padding: 52px 0 38px; }
+    .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }
+    .footer-brand .crest { width: 54px; height: 60px; }
+    .footer-brand strong { color: white; font: 700 1.15rem "Playfair Display", serif; }
+    footer p { color: #aab9ca; font-size: .94rem; }
+    footer h4 { color: white; font: 700 1.1rem "Playfair Display", serif; margin-bottom: 13px; }
+    .footer-links { list-style: none; display: grid; gap: 8px; }
+    .footer-links a:hover { color: #f0ca73; }
+    .copyright { border-top: 1px solid rgba(255,255,255,.12); padding: 16px 0; font-size: .85rem; }
+    .copyright-inner { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav { gap: 12px; }
+      nav a { font-size: .87rem; }
+      .brand { min-width: 225px; }
+      .brand-title { font-size: 1.08rem; }
+    }
+    @media (max-width: 760px) {
+      .topbar-inner { justify-content: center; }
+      .topbar-links { display: none; }
+      .header-main { min-height: 78px; }
+      .crest { width: 55px; height: 61px; }
+      .brand { min-width: 0; }
+      .brand-title { font-size: 1rem; }
+      .brand-subtitle { font-size: .76rem; }
+      .menu-toggle { display: block; }
+      nav {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        background: white; padding: 18px 5%; border-bottom: 1px solid var(--line);
+        box-shadow: 0 15px 25px rgba(16,43,78,.1); align-items: stretch;
+      }
+      nav.open { display: grid; }
+      nav a { padding: 8px 0; }
+      nav .apply-link { text-align: center; }
+      .hero { min-height: 510px; background-position: 58% center; }
+      .hero-content { padding: 65px 0; }
+      .hero-stamp { width: 95px; height: 95px; font-size: .65rem; right: 5%; bottom: 18px; }
+      .notice { grid-template-columns: 1fr; gap: 5px; padding: 17px; }
+      section { padding: 65px 0; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+      .about-image, .about-image img { min-height: 300px; }
+      .cards, .campus-grid { grid-template-columns: 1fr 1fr; }
+      .stats-grid { grid-template-columns: 1fr 1fr; row-gap: 30px; }
+      .admission-panel { padding: 28px; align-items: flex-start; flex-direction: column; }
+      .footer-main { grid-template-columns: 1fr 1fr; }
+      .footer-main > div:first-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 2.65rem; }
+      .hero p { font-size: 1rem; }
+      .cards, .campus-grid { grid-template-columns: 1fr; }
+      .check-list { grid-template-columns: 1fr; }
+      .footer-main { grid-template-columns: 1fr; }
+      .footer-main > div:first-child { grid-column: auto; }
+      .hero-stamp { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fa-solid fa-location-dot"></i> Madora, Mahavan</span>
+      <div class="topbar-links">
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#contact"><i class="fa-regular fa-envelope"></i> संपर्क करें</a>
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#admission"><i class="fa-solid fa-graduation-cap"></i> प्रवेश जानकारी</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-main">
+      <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#" class="brand" aria-label="RBS College Home">
+        <div class="crest">
+          <div class="crest-inner">
+            <i class="fa-solid fa-book-open"></i>
+            <strong>RBS</strong>
+            <small>COLLEGE</small>
+          </div>
+        </div>
+        <div>
+          <div class="brand-title">RBS College</div>
+          <div class="brand-subtitle">Madora, Mahavan</div>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="मेन्यू खोलें">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav">
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#home">होम</a>
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#about">हमारे बारे में</a>
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#courses">कोर्स</a>
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#campus">कैंपस</a>
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#contact">संपर्क</a>
+        <a class="apply-link" href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#admission">प्रवेश जानकारी</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-tag">ज्ञान • अनुशासन • उज्ज्वल भविष्य</div>
+          <h1>शिक्षा जो<br>बदलाव लाए।</h1>
+          <p>
+            RBS College, Madora Mahavan में सीखने, आगे बढ़ने और अपने सपनों को
+            साकार करने की प्रेरणा पाएं।
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-gold" href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#courses"><i class="fa-solid fa-book-open"></i> कोर्स देखें</a>
+            <a class="btn btn-light" href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#about"><i class="fa-regular fa-circle-play"></i> कॉलेज के बारे में</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stamp"><div><i class="fa-solid fa-award"></i>LEARN<br>GROW<br>LEAD</div></div>
+    </section>
+
+    <div class="container notice-wrap">
+      <div class="notice">
+        <div class="notice-label"><i class="fa-solid fa-bullhorn"></i> सूचना केंद्र</div>
+        <div class="notice-text">प्रवेश, परीक्षा और कॉलेज की नई सूचनाओं के लिए इस स्थान को अपडेट करें।</div>
+        <a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#contact">संपर्क करें <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="./RBS College _ Madora Mahavan_files/photo-1523050854058-8df90110c9f1" alt="कॉलेज के विद्यार्थी">
+          <div class="image-caption">
+            <strong>हर विद्यार्थी में है एक नई संभावना</strong>
+            <span>सही मार्गदर्शन के साथ अपने लक्ष्य की ओर बढ़ें।</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="section-kicker">RBS COLLEGE के बारे में</div>
+          <h2>सीखने का अनुभव, जीवन भर की ताकत।</h2>
+          <p>
+            RBS College, Madora Mahavan विद्यार्थियों को ज्ञान, कौशल और आत्मविश्वास
+            के साथ आगे बढ़ने का अवसर देने के उद्देश्य से समर्पित है।
+          </p>
+          <p>
+            यहाँ आप अपनी रुचि के अनुसार शिक्षा प्राप्त कर सकते हैं और अपने भविष्य
+            के लिए मजबूत नींव तैयार कर सकते हैं।
+          </p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-check"></i>विद्यार्थी-केंद्रित शिक्षा</li>
+            <li><i class="fa-solid fa-circle-check"></i>अनुभवी मार्गदर्शन</li>
+            <li><i class="fa-solid fa-circle-check"></i>अनुशासित वातावरण</li>
+            <li><i class="fa-solid fa-circle-check"></i>कौशल विकास पर ध्यान</li>
+          </ul>
+          <a class="btn btn-gold" style="background:var(--navy);color:white" href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#contact">कॉलेज से जुड़ें <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cream-section" id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">शिक्षा के अवसर</div>
+          <h2>अपने भविष्य का रास्ता चुनें</h2>
+          <p>यहाँ अपने कॉलेज में उपलब्ध सही कोर्स, योग्यता और अवधि की जानकारी जोड़ें।</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-flask"></i></div>
+            <h3>विज्ञान</h3>
+            <p>विज्ञान वर्ग के उपलब्ध विषय, प्रवेश योग्यता और आगे के करियर विकल्प यहाँ लिखें।</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>कला</h3>
+            <p>कला वर्ग के विषयों और पढ़ाई से जुड़ी पूरी जानकारी यहाँ शामिल करें।</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-calculator"></i></div>
+            <h3>वाणिज्य</h3>
+            <p>वाणिज्य वर्ग के कोर्स, विषय और करियर संभावनाओं का विवरण यहाँ दें।</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>कंप्यूटर शिक्षा</h3>
+            <p>कंप्यूटर से जुड़े उपलब्ध कोर्स और प्रशिक्षण की जानकारी यहाँ जोड़ें।</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-language"></i></div>
+            <h3>भाषा एवं साहित्य</h3>
+            <p>भाषा और साहित्य के विषयों की जानकारी विद्यार्थियों के लिए यहाँ रखें।</p>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3>अन्य कार्यक्रम</h3>
+            <p>कॉलेज के अन्य पाठ्यक्रम, गतिविधियाँ या विशेष प्रशिक्षण यहाँ बताएं।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="container stats-grid">
+        <div><div class="stat-number">01</div><div class="stat-label">शिक्षा और विकास</div></div>
+        <div><div class="stat-number">02</div><div class="stat-label">सीखने के अवसर</div></div>
+        <div><div class="stat-number">03</div><div class="stat-label">विद्यार्थी गतिविधियाँ</div></div>
+        <div><div class="stat-number">04</div><div class="stat-label">भविष्य की तैयारी</div></div>
+      </div>
+    </div>
+
+    <section id="admission">
+      <div class="container">
+        <div class="admission-panel">
+          <div>
+            <h2>प्रवेश से जुड़ी जानकारी चाहिए?</h2>
+            <p>प्रवेश प्रक्रिया, जरूरी दस्तावेज़ और अंतिम तारीख की जानकारी कॉलेज से प्राप्त करें।</p>
+          </div>
+          <a class="btn btn-gold" href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#contact"><i class="fa-solid fa-phone"></i> हमसे संपर्क करें</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cream-section" id="campus">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">कॉलेज जीवन</div>
+          <h2>सीखने और आगे बढ़ने की जगह</h2>
+          <p>इन तस्वीरों को अपने कॉलेज की असली इमारत, कक्षा और गतिविधियों की तस्वीरों से बदलें।</p>
+        </div>
+        <div class="campus-grid">
+          <div class="campus-tile" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"><span>कॉलेज परिसर</span></div>
+          <div class="campus-tile" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"><span>कक्षा एवं शिक्षा</span></div>
+          <div class="campus-tile" style="background-image:url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"><span>विद्यार्थी गतिविधियाँ</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">हमसे मिलें</div>
+          <h2>संपर्क और पता</h2>
+          <p>फोन नंबर, ईमेल और कॉलेज का पूरा पता यहाँ सही जानकारी से भरें।</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>RBS College</h3>
+            <div class="contact-row"><i class="fa-solid fa-location-dot"></i><span>Madоra, Mahavan, Uttar Pradesh<br>यहाँ पूरा डाक पता जोड़ें</span></div>
+            <div class="contact-row"><i class="fa-solid fa-phone"></i><span>यहाँ कॉलेज का फोन नंबर जोड़ें</span></div>
+            <div class="contact-row"><i class="fa-regular fa-envelope"></i><span>यहाँ कॉलेज का ईमेल जोड़ें</span></div>
+            <div class="contact-row"><i class="fa-regular fa-clock"></i><span>कार्यालय समय: यहाँ समय जोड़ें</span></div>
+          </div>
+          <div class="contact-map">
+            <div>
+              <i class="fa-solid fa-map-location-dot"></i>
+              <h3>Madоra, Mahavan</h3>
+              <p>यहाँ Google Maps का लिंक या एम्बेड जोड़ा जा सकता है।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-main">
+      <div>
+        <div class="footer-brand">
+          <div class="crest"><div class="crest-inner"><i class="fa-solid fa-book-open"></i><strong>RBS</strong><small>COLLEGE</small></div></div>
+          <strong>RBS College</strong>
+        </div>
+        <p>शिक्षा, ज्ञान और उज्ज्वल भविष्य की ओर।<br>Madоra, Mahavan</p>
+      </div>
+      <div>
+        <h4>महत्वपूर्ण लिंक</h4>
+        <ul class="footer-links">
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#about">हमारे बारे में</a></li>
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#courses">कोर्स</a></li>
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#admission">प्रवेश जानकारी</a></li>
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#campus">कॉलेज जीवन</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>विद्यार्थियों के लिए</h4>
+        <ul class="footer-links">
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#contact">संपर्क करें</a></li>
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#courses">पाठ्यक्रम जानकारी</a></li>
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#admission">प्रवेश प्रक्रिया</a></li>
+          <li><a href="http://127.0.0.1:5500/Codex/2026-11-28/gi/college.html#home">वापस ऊपर जाएँ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container copyright-inner">
+        <span>© 2026 RBS College, Madora Mahavan</span>
+        <span>सभी अधिकार सुरक्षित</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    menuToggle.addEventListener("click", () => {
+      mainNav.classList.toggle("open");
+      const icon = menuToggle.querySelector("i");
+      icon.classList.toggle("fa-bars");
+      icon.classList.toggle("fa-xmark");
+    });
+
+    mainNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => mainNav.classList.remove("open"));
+    });
+  </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
